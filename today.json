@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T05:40:22Z",
+ "at": "2026-12-29T07:35:19Z",
  "date": "2026-12-29",
  "exam": {
   "name": "1차 시험",
@@ -38,11 +38,11 @@
   },
   {
    "id": "d1229-trademark",
-   "title": "산재 상표 37문",
-   "range": "#A3-S1-#A3-S7, #B1-OX1-#B1-OX9, #B1-S1-#B1-S4, #B2-OX1-#B2-OX17",
+   "title": "산재 상표",
+   "range": "A3-S1-B2-S19",
    "min": 90,
-   "next": "#A3-S1부터 5문만 풀기",
-   "status": "todo"
+   "next": "B2-S20부터",
+   "status": "done"
   },
   {
    "id": "d1229-review-bucket",
